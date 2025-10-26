@@ -1,0 +1,26 @@
+{
+  "game": {
+    "roomCount": 9,
+    "minRooms": 5,
+    "maxRooms": 20
+  },
+  "rooms": {
+    "special": {
+      "lobby": 1,
+      "kitchen": 1,
+      "garden": 1,
+      "ghosthouse": 1,
+      "pub": 1
+    },
+    "normalTypes": [
+      "Bedroom",
+      "Storage Room",
+      "Empty Room",
+      "Blank Room",
+      "Treasure Room",
+      "Library",
+      "Armory",
+      "Dungeon"
+    ]
+  }
+}
